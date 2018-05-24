@@ -31,5 +31,7 @@ After observing seasonality and confirming with ACF and PACF charts. Used SARIMA
 
 This model's root mean squared error is 9.71079 between existing volume and predicted volume. However, RMSE is 0.5045 between Log(Volume) and Log(predicted_volume). 
 
+_Please find sample model equation:_
+<img src='https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Equation_implemented.png'>
 _Please find the results below:_
 <img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Model_result.png" width=750 height=450>
