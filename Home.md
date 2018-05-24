@@ -46,3 +46,7 @@ _Please find the results below:_
 
 ### Jupyter notebook link:
 [TimeSeriesAnalysis_with_SARIMAX.ipynb](https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/TimeSeriesAnalysis%20with%20SARIMAX.ipynb)
+
+### Files details:
+[Train.xlsx](https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Data%20Science%20Test/Test.xlsx)
+[Results.csv](https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Results.csv)
