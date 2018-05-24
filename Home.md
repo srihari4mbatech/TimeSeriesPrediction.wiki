@@ -1,4 +1,4 @@
-Welcome to the TimeSeriesPrediction wiki!
+<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/TSA_Forecast.png">
 ## Problem Statement:
 Forecast the sales volume of product_1 for 2017 based on sales volume for the period 2013 to 2016.
 
