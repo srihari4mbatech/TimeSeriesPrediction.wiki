@@ -33,6 +33,10 @@ This model's root mean squared error is 9.71079 between existing volume and pred
 
 _Please find sample model equation:_
 <img src='https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Equation_implemented.png'>
+for this model since 6 months is the season, equation has to amended for t-12 to t-6. y*(t) is derived from y(t) as first differences and 6th difference. 
 
 _Please find the results below:_
 <img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Model_result.png" width=750 height=450>
+
+1. _For this model all coefficients p values are less than standard alpha(0.05)_
+2. _RMSE is 0.5045_
