@@ -45,7 +45,7 @@ _Please find the results below:_
 <img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Model_result.png" width=750 height=450>
 
 1. _For this model all coefficients p values are less than standard alpha(0.05)_
-2. _RMSE is 0.5045_
+2. _RMSE is 0.5045 w.r.to Log(volume) prediction_
 
 ### Prediction value graph:
 <img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Prediction_result.png">
