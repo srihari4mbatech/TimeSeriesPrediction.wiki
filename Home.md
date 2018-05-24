@@ -2,6 +2,8 @@ Welcome to the TimeSeriesPrediction wiki!
 ## Problem Statement:
 Forecast the sales volume of product_1 for 2017 based on sales volume for the period 2013 to 2016.
 
+## Methodology:
+<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Methodology.png">
 ## Details of Data:
 
 Given data has sales of product_1 from Jan'2013 to Dec'2016. i.e., 4 years monthly sales volume of product named Product_1.
