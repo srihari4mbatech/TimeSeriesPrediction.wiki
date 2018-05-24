@@ -4,7 +4,7 @@ Forecast the sales volume of product_1 for 2017 based on sales volume for the pe
 
 ## Methodology:
 
-<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Methodology.png">
+<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Methodology1.png">
 
 ## Details of Data:
 
