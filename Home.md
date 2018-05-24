@@ -6,7 +6,9 @@ Forecast the sales volume of product_1 for 2017 based on sales volume for the pe
 
 <img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Methodology1.png">
 
-## Details of Data:
+### Tools used:
+* Pandas, Jupyter environment, stats model, scikitlearn, matplotlib --Python
+## Description of Data:
 
 Given data has sales of product_1 from Jan'2013 to Dec'2016. i.e., 4 years monthly sales volume of product named Product_1.
 
