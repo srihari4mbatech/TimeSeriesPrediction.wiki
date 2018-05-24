@@ -45,4 +45,4 @@ _Please find the results below:_
 <img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Prediction_result.png">
 
 ### Jupyter notebook link:
-![Code book](https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/TimeSeriesAnalysis%20with%20SARIMAX.ipynb)
+[TimeSeriesAnalysis_with_SARIMAX.ipynb](https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/TimeSeriesAnalysis%20with%20SARIMAX.ipynb)
