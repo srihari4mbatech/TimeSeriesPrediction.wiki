@@ -5,5 +5,6 @@ Forecasting the sales of product for 2017 based on sales of product for the peri
 ## Details of Data:
 
 Given data has sales of product_1 from Jan'2013 to Dec'2016. i.e., 4 years monthly sales volume of product named Product_1.
+
 **Below is Trend and histogram of Volume**:
-<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Volume_graphs.png" width=700 height=200>
+<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Volume_graph.png" width=700 height=200>
