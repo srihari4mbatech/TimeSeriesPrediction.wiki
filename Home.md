@@ -7,7 +7,7 @@ Forecast the sales volume of product_1 for 2017 based on sales volume for the pe
 Given data has sales of product_1 from Jan'2013 to Dec'2016. i.e., 4 years monthly sales volume of product named Product_1.
 
 **Below is Trend and histogram of Volume**:
-<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Volume_graph.png" width=700 height=200>
+<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Volume_graph.png">
 
 1. In the above graph we can observe Sales volumes reached its highest peak in July'2016 (i.e.,35.0172) and lowest in Jan'2013 (i.e.,17.58). And 50% of values are around 13 and 21. 
 <img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Descriptive_stats.png" height=70 width=400>
