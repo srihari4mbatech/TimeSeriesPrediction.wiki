@@ -23,7 +23,7 @@ Have tried to apply Dickey Fuller unit root test however null hypothesis is reje
 **ACF & PCF**: 
 Have prepared ACF and PCF charts on Logarithmic value of volume, this helped me to know p as 2 and q can be 1. 
 
-<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/ACF%20%26%20PACF%20graphs.png" height=250 width=750>
+<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/ACF%20%26%20PACF%20graphs.png">
 
 ### SARIMAX implementation:
 
@@ -33,5 +33,6 @@ This model's root mean squared error is 9.71079 between existing volume and pred
 
 _Please find sample model equation:_
 <img src='https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Equation_implemented.png'>
+
 _Please find the results below:_
 <img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Model_result.png" width=750 height=450>
