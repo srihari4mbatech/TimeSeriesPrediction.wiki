@@ -24,3 +24,12 @@ Have tried to apply Dickey Fuller unit root test however null hypothesis is reje
 Have prepared ACF and PCF charts on Logarithmic value of volume, this helped me to know p as 2 and q can be 1. 
 
 <img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/ACF%20%26%20PACF%20graphs.png" height=350 width=750>
+
+### SARIMAX implementation:
+
+After observing seasonality and confirming with ACF and PACF charts. Used SARIMAX to prepare model which can predict future sales of this product. And considered season_order parameter s as 6,d as 1 and p as 2.
+
+This model's root mean squared error is 9.71079 between existing volume and predicted volume. However, RMSE is 0.5045 between Log(Volume) and Log(predicted_volume). 
+
+_Please find the results below:_
+<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Model_result.png" width=750 height=500>
