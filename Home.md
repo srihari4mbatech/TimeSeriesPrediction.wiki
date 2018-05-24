@@ -23,7 +23,7 @@ Have tried to apply Dickey Fuller unit root test however null hypothesis is reje
 **ACF & PCF**: 
 Have prepared ACF and PCF charts on Logarithmic value of volume, this helped me to know p as 2 and q can be 1. 
 
-<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/ACF%20%26%20PACF%20graphs.png" height=350 width=750>
+<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/ACF%20%26%20PACF%20graphs.png" height=250 width=750>
 
 ### SARIMAX implementation:
 
