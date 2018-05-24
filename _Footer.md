@@ -1,1 +1,1 @@
-Reachme at srihari.mba@gmail.com and tweet me at @sriharimba
+Reachme at srihari.mba@gmail.com and tweet me at [@sriharimba](https://twitter.com/Sriharimba)
