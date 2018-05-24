@@ -40,3 +40,9 @@ _Please find the results below:_
 
 1. _For this model all coefficients p values are less than standard alpha(0.05)_
 2. _RMSE is 0.5045_
+
+### Prediction value graph:
+<img src="https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/Prediction_result.png">
+
+### Jupyter notebook link:
+![Code book](https://github.com/srihari4mbatech/TimeSeriesPrediction/blob/master/TimeSeriesAnalysis%20with%20SARIMAX.ipynb)
